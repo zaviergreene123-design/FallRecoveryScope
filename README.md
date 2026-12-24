@@ -7,7 +7,7 @@ MATLAB/Simulink inverted pendulum model that studies how longer neural delay and
 
 
 ## Motivation:
-Falls amongst older adults are a big issue that impact the individual through various physical factors from minor scrapes to life-threatening injuries that can lead to diminishing mobility. I created this repository to emphasize the importance of studying neural delay and physical strength and how both these factors can prevent falls. For adults 65 and older, falls are the leading cause of injury with reports that 1 in 4 older adults report falling every year while recently having 64.7 per 100,000 older adult deaths to falls in 2024 (CDC, 2024).
+Falls amongst older adults are a big issue that impact the individual through various physical factors from minor scrapes to life-threatening injuries that can lead to diminishing mobility. I created this repository to emphasize the importance of studying neural delay and physical strength and how both these factors can prevent falls. For adults 65 and older, falls are the leading cause of injury with reports that 1 in 4 older adults report falling every year while recently having 78.4 per 100,000 older adult deaths to falls in 2024 (CDC, 2024).
 
 
 
